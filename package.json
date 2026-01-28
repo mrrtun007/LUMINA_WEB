@@ -1,0 +1,15 @@
+{
+  "name": "lumina-spa",
+  "version": "1.0.0",
+  "description": "LUMINA - The Ultimate Sanctuary Spa Website",
+  "scripts": {
+    "start": "node server.js",
+    "build": "echo 'No build step required'"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["spa", "luxury", "wellness"],
+  "author": "",
+  "license": "ISC"
+}
